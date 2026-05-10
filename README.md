@@ -1,6 +1,14 @@
 # AI 电商运营内容工作台 + Pixelle 视频生产包
 
-一天版 **Streamlit** MVP：输入产品资料后，由 **本地 Mock** 生成运营文案、多语言摘要、图片提示词、**Pixelle-Video** 可用的视频生产包；支持 **Markdown 下载/保存** 与 **`outputs/videos/` 本地 MP4 播放**。
+一天版 **Streamlit** MVP：输入产品资料后，由 **本地 Mock** 生成下列内容（**无真实 LLM**）；支持 **Markdown 下载/保存** 与 **`outputs/videos/` 本地 MP4 播放**。
+
+**Mock 生成范围（与页面对齐）**
+
+- B2B 产品标题、核心关键词、五点卖点、详情页文案  
+- **FAQ**、**询盘回复话术**  
+- 英文 / 葡萄牙语文案摘要  
+- 图片生成提示词（英文）  
+- **Pixelle-Video 视频生产包**：视频主题、固定口播文案、分镜脚本、TTS/BGM 建议、**视频比例建议**、**视频模板建议**、**复制到 Pixelle-Video 的操作说明（详解 + 摘要清单）**
 
 **当前模式：Mock 演示模式 / 半自动 Pixelle 工作流**（页面顶部同步展示）。不调用真实 LLM；不自动调用 Pixelle Python API；需用户将 Pixelle 导出的 MP4 手动放回 `outputs/videos/`。
 
